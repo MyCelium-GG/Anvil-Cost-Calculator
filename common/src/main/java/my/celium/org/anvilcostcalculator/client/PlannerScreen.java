@@ -20,12 +20,12 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.EditBox;
-import net.minecraft.client.gui.screens.Screen;
+import my.celium.org.anvilcostcalculator.compat.CompatScreen;
 import net.minecraft.client.gui.screens.inventory.AnvilScreen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.client.renderer.RenderPipelines;
-import net.minecraft.client.resources.sounds.SimpleSoundInstance;
+import my.celium.org.anvilcostcalculator.compat.Pipelines;
+import my.celium.org.anvilcostcalculator.compat.ClientCompat;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -55,7 +55,7 @@ import net.minecraft.world.item.enchantment.EnchantmentHelper;
  * <p>Opening it over the anvil keeps the anvil open (replacing a container screen sends nothing
  * to the server), so closing it returns to the anvil with its items in place. Client only.
  */
-public final class PlannerScreen extends Screen {
+public final class PlannerScreen extends CompatScreen {
     // Vanilla menu colours.
     static final int WHITE = 0xFFFFFFFF;
     static final int GREY = 0xFFA0A0A0;
@@ -300,8 +300,8 @@ public final class PlannerScreen extends Screen {
     // ---------------------------------------------------------------- render
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor gfx, int mouseX, int mouseY, float a) {
-        super.extractRenderState(gfx, mouseX, mouseY, a);
+    protected void extract(GuiGraphicsExtractor gfx, int mouseX, int mouseY, float a) {
+        extractWidgets(gfx, mouseX, mouseY, a);
         gfx.centeredText(font, title, width / 2, picking ? 10 : 12, WHITE);
         separator(gfx, top() - 2);
         separator(gfx, bottom());
@@ -321,7 +321,7 @@ public final class PlannerScreen extends Screen {
     /** A vanilla button drawn in place (used inside the scrolling lists). */
     private void fakeButton(GuiGraphicsExtractor gfx, int x, int y, int w, Component label, boolean active,
             boolean hover) {
-        gfx.blitSprite(RenderPipelines.GUI_TEXTURED, !active ? BUTTON_OFF : hover ? BUTTON_HOVER : BUTTON, x, y, w,
+        gfx.blitSprite(Pipelines.TEXTURED, !active ? BUTTON_OFF : hover ? BUTTON_HOVER : BUTTON, x, y, w,
                 BUTTON_H);
         int color = active ? WHITE : GREY;
         Component text = font.width(label) > w - 6 ? Component.literal(fit(label.getString(), w - 6)) : label;
@@ -801,7 +801,7 @@ public final class PlannerScreen extends Screen {
     }
 
     private void click() {
-        Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1f));
+        Minecraft.getInstance().getSoundManager().play(ClientCompat.uiSound(SoundEvents.UI_BUTTON_CLICK, 1f));
     }
 
     /** The first chosen enchantment (on the item or as a book) this one cannot coexist with. */
