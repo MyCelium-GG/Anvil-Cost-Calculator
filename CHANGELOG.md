@@ -14,10 +14,6 @@ It runs on Minecraft 26.3, 26.2 and 26.1 (Fabric + Forge + NeoForge, Java 25) an
 
 ### Changed
 - Needs Mycel 1.7.0.
-
-## [Unreleased]
-
-### Changed
 - The planner is redone as a normal Minecraft menu: a centred title, dark lists and vanilla buttons. Each enchantment has an "On item" and a "Book" button: click for the next level, right-click for the previous one, shift-click for max or off.
 - The cheapest order shows each anvil step with the real item and book icons (left slot + right slot) and its cost in the anvil's own green, or red when it is Too Expensive.
 
