@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/anvil-cost-calculator"><img src="https://img.shields.io/curseforge/dt/1752296?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/anvil-cost-calculator/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.3-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.3"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/anvil-cost-calculator/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.4-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.4"></a>
   <img src="https://img.shields.io/badge/loaders-Fabric%2C%20Forge%2C%20NeoForge-1E88E5?style=flat-square" alt="Fabric, Forge, NeoForge">
   <img src="https://img.shields.io/badge/side-client%20only-8E44AD?style=flat-square" alt="Client only">
   <img src="https://img.shields.io/badge/Java-25-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 25">
@@ -21,7 +21,7 @@
 
 ![Behavior](https://raw.githubusercontent.com/MyCelium-GG/Anvil-Cost-Calculator/8cb8fa798d81/docs/img/banners/behavior.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Anvil-Cost-Calculator/8cb8fa798d81/docs/img/banners/behavior-box.svg" alt="An XP button sits in the anvil's top-right corner. It opens the planner without closing the anvil; &quot;Back to anvil&quot; (or Esc) returns to it with your items still in the slots. Pick the item: A searchable grid of every item at least one enchantment supports - every tool, weapon and armor piece, plus flint and steel, shears, fishing rods, elytra, shields, brushes, maces, carrot on a stick, and anythin" width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/Anvil-Cost-Calculator/main/docs/img/banners/behavior-box.svg" alt="An XP button sits in the anvil's top-right corner. It opens the planner without closing the anvil; &quot;Back to anvil&quot; (or Esc) returns to it with your items still in the slots. Pick the item: A searchable grid of every item at least one enchantment supports - every tool, weapon and armor piece, plus flint and steel, shears, fishing rods, elytra, shields, brushes, maces, carrot on a stick, and anythin" width="100%">
 
 ![Anonymous stats](https://raw.githubusercontent.com/MyCelium-GG/Anvil-Cost-Calculator/8cb8fa798d81/docs/img/banners/anonymous-stats.svg)
 
